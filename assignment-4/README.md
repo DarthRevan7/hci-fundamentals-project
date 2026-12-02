@@ -30,7 +30,7 @@ We built two paper prototypes for the same three tasks:
 | --- | --- | --- | --- |
 | E1 | Ali Manavi (s359254, group "Happy Path") | P1 | 23 |
 | E2 | Marco Oliviero (s361264) | P2 | 23 |
-| E3 | Name Surname (sXXXXXX) | P2 | 16 |
+| E3 | Marco Rubino | P2 | 16 |
 
 Duplicates are merged only within the same prototype. Some problems in P2 were found by both evaluators.
 
@@ -177,7 +177,7 @@ P2's touch screens already contained solutions to several of P1's violations. We
 
 The two screens come from the selected Prototype 1 (classic app), redesigned with the evaluation fixes applied.
 
-**Public link:** [Step-by-Step – Figma prototype](https://www.figma.com/proto/XXXXXXXX)
+**Public link:** [Step-by-Step – Figma prototype](https://www.figma.com/design/VTlj42Jre3FMQLXEVtnrZS/Step-by-Step-%E2%80%93-Hi-fi-screens--Group-Stars-?node-id=2-73&t=3bK8vnQRL5mbPtcT-1)
 
 Before handing in, open the link in a private window to check that it works without logging in (Share → "Anyone with the link can view").
 
